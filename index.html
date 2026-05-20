@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Assistant</title>
+    <link rel="stylesheet" href="/src/app/styles.css" />
+  </head>
+  <body>
+    <div id="float-bg" class="float-bg" aria-hidden="true"></div>
+
+    <div class="app">
+      <header class="header">
+        <h1>Research Assistant</h1>
+        <p class="tagline">Topic in → research report out</p>
+      </header>
+
+      <main class="main">
+        <section class="panel input-panel">
+          <label class="label" for="topic">Research topic</label>
+          <textarea
+            id="topic"
+            class="topic-input"
+            rows="3"
+            placeholder="e.g. Impact of intermittent fasting on metabolic health"
+          ></textarea>
+          <div class="actions">
+            <button id="run-btn" type="button" class="btn btn-primary">
+              Run research
+            </button>
+          </div>
+        </section>
+
+        <section id="status-panel" class="panel status-panel hidden">
+          <p id="status-text" class="status-text">Ready</p>
+          <ul id="steps" class="steps"></ul>
+        </section>
+
+        <section id="results" class="panel results-panel hidden">
+          <nav class="tabs" role="tablist">
+            <button
+              type="button"
+              class="tab active"
+              data-tab="report"
+              role="tab"
+              aria-selected="true"
+            >
+              Report
+            </button>
+            <button type="button" class="tab" data-tab="sources" role="tab">
+              Sources
+            </button>
+          </nav>
+
+          <div id="tab-report" class="tab-panel active">
+            <article id="report-body" class="report-body"></article>
+          </div>
+          <div id="tab-sources" class="tab-panel">
+            <ul id="sources-list" class="source-list"></ul>
+          </div>
+        </section>
+
+        <section id="error-panel" class="panel error-panel hidden">
+          <p id="error-text"></p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

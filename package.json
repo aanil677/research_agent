@@ -1,0 +1,22 @@
+{
+  "name": "research-agentic-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.2.0"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.1.28",
+    "@langchain/core": "^1.1.47",
+    "@mlc-ai/web-llm": "^0.2.83",
+    "duck-duck-scrape": "^2.2.7"
+  }
+}
